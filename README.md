@@ -27,8 +27,7 @@ The biological model used in this practices are **sarbecoviruses**, and more spe
 <img src="https://github.com/salejandro/Comparative-Genomics-MGG/blob/main/images/41392_2021_653_Fig1_HTML.webp" width="900" heigh="900">
 </p>
 
-> **Fig. 1** Schematic diagrams of the SARS-CoV-2 virus particle (a) and genome (b). The genome encodes sixteen nonstructural proteins (nsp1–11, 12–16) and six accessory proteins. Plpro: papain like protease, 3CLPro: 3C-like proteinase, *__RdRp: RNA-dependent RNA polymerase__*, Hel:
-Helicase, *__S: spike__*. From [Zang et al. (2021)](https://www.nature.com/articles/s41392-021-00653-w).
+> **Fig. 1** Schematic diagrams of the SARS-CoV-2 virus particle (a) and genome (b). The genome encodes sixteen nonstructural proteins (nsp1–11, 12–16) and six accessory proteins. Plpro: papain like protease, 3CLPro: 3C-like proteinase, *__RdRp: RNA-dependent RNA polymerase__*, Hel: Helicase, *__S: spike__*. From [Zang et al. (2021)](https://www.nature.com/articles/s41392-021-00653-w).
 
 </br>
 
@@ -217,7 +216,7 @@ In the second part of the practice, we focus on identifying Spike amino-acid pos
 
 </br>
 
-v**Table 1**. Frequencies and selective regimes in non-Omicron SARS-CoV-2 genomes of the 30 Spike amino acid mutations relative to Wuhan-Hu-1 (modified from [Martin et al. 2022](https://academic.oup.com/mbe/article/39/4/msac061/6553617)). Since the length of the Spike protein is highly conserved across the BA.1 sequences, the numbering of the positions in the table will match that of the alignment that your will use in this practice.<\sub>
+> **Table 1**. Frequencies and selective regimes in non-Omicron SARS-CoV-2 genomes of the 30 Spike amino acid mutations relative to Wuhan-Hu-1 (modified from [Martin et al. 2022](https://academic.oup.com/mbe/article/39/4/msac061/6553617)). Since the length of the Spike protein is highly conserved across the BA.1 sequences, the numbering of the positions in the table will match that of the alignment that your will use in this practice.
 
 <p align="center">
 <img src="https://github.com/salejandro/Comparative-Genomics-MGG/blob/main/images/table_non-omicron_sites.png" width="1200">
@@ -229,7 +228,7 @@ v**Table 1**. Frequencies and selective regimes in non-Omicron SARS-CoV-2 genome
 <img src="https://github.com/salejandro/Comparative-Genomics-MGG/blob/main/images/spike_selection.png" width="800">
 </p>
 
-<sub>**Figure x**. Figure. Distribution of Omicron BA.1 Spike mutations relative to Wuhan-Hu-1. Red indicates sites under positive selection, blue indicates sites under negative selection or no detectable selection in pre-Omicron lineages, and black indicates insertions and deletions. Thirteen of the fourteen blue sites are grouped into three clusters (modified from [Martin et al. 2022](https://academic.oup.com/mbe/article/39/4/msac061/6553617))<\sub>
+> **Fig 4**. Figure. Distribution of Omicron BA.1 Spike mutations relative to Wuhan-Hu-1. Red indicates sites under positive selection, blue indicates sites under negative selection or no detectable selection in pre-Omicron lineages, and black indicates insertions and deletions. Thirteen of the fourteen blue sites are grouped into three clusters (modified from [Martin et al. 2022](https://academic.oup.com/mbe/article/39/4/msac061/6553617)).
 
 
 </br>
