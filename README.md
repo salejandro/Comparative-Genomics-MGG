@@ -228,7 +228,7 @@ In the second part of the practice, we focus on identifying Spike amino-acid pos
 <img src="https://github.com/salejandro/Comparative-Genomics-MGG/blob/main/images/spike_selection.png" width="800">
 </p>
 
-> **Fig 4**. Figure. Distribution of Omicron BA.1 Spike mutations relative to Wuhan-Hu-1. Red indicates sites under positive selection, blue indicates sites under negative selection or no detectable selection in pre-Omicron lineages, and black indicates insertions and deletions. Thirteen of the fourteen blue sites are grouped into three clusters (modified from [Martin et al. 2022](https://academic.oup.com/mbe/article/39/4/msac061/6553617)).
+> **Fig. 4**. Distribution of Omicron BA.1 Spike mutations relative to Wuhan-Hu-1. Red indicates sites under positive selection, blue indicates sites under negative selection or no detectable selection in pre-Omicron lineages, and black indicates insertions and deletions. Thirteen of the fourteen blue sites are grouped into three clusters (modified from [Martin et al. 2022](https://academic.oup.com/mbe/article/39/4/msac061/6553617)).
 
 
 </br>
