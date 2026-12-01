@@ -225,6 +225,12 @@ In the second part of the practice, we focus on identifying Spike amino-acid pos
 
 </br>
 
+<p align="center">
+<img src="https://github.com/salejandro/Comparative-Genomics-MGG/blob/main/images/spike_selction.png" width="1200">
+</p>
+
+</br>
+
 ### Workflow:
 
 1.  You have first to trim down genomic sequences to the S-gene neighborhood using a `Python` script:
