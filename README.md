@@ -226,8 +226,11 @@ In the second part of the practice, we focus on identifying Spike amino-acid pos
 </br>
 
 <p align="center">
-<img src="https://github.com/salejandro/Comparative-Genomics-MGG/blob/main/images/spike_selection.png" width="500">
+<img src="https://github.com/salejandro/Comparative-Genomics-MGG/blob/main/images/spike_selection.png" width="800">
 </p>
+
+##### **Figure 1**. Frequencies and selective regimes in non-Omicron SARS-CoV-2 genomes of the 30 Spike amino acid mutations relative to Wuhan-Hu-1 (modified from [Martin et al. 2022](https://academic.oup.com/mbe/article/39/4/msac061/6553617)). Since the length of the Spike protein is highly conserved across the BA.1 sequences, the numbering of the positions in the table will match that of the alignment that your will use in this practice
+
 
 </br>
 
