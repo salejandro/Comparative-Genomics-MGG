@@ -226,7 +226,7 @@ In the second part of the practice, we focus on identifying Spike amino-acid pos
 </br>
 
 <p align="center">
-<img src="https://github.com/salejandro/Comparative-Genomics-MGG/blob/main/images/spike_selction.png" width="1200">
+<img src="https://github.com/salejandro/Comparative-Genomics-MGG/blob/main/images/spike_selection.png" width="500">
 </p>
 
 </br>
